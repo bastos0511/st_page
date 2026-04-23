@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Stream Plus - Tu catálogo definitivo de servicios de streaming. Encuentra las mejores plataformas al mejor precio." />
+  <title>Stream Plus | Catálogo de Streaming</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">▶</span>
+        <span class="logo-text">Stream<span class="logo-accent">Plus</span></span>
+      </div>
+      <nav class="nav-links">
+        <a href="#catalogo" class="nav-link">Catálogo</a>
+        <a href="#planes" class="nav-link">Planes</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+      <button class="nav-cta" id="btn-suscribirse">Suscribirse</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-dots"></div>
+    <div class="hero-content">
+      <span class="hero-badge">🎬 Más de 10 plataformas disponibles</span>
+      <h1 class="hero-title">Todo el streaming,<br /><span class="hero-title-accent">en un solo lugar</span></h1>
+      <p class="hero-subtitle">Accede a las mejores plataformas de entretenimiento con los mejores precios. Películas,
+        series, deportes y mucho más.</p>
+      <div class="hero-actions">
+        <a href="#catalogo" class="btn-primary" id="btn-ver-catalogo">Ver Catálogo</a>
+        <a href="#planes" class="btn-ghost" id="btn-ver-planes">Ver Planes</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Plataformas</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">50K+</span>
+          <span class="stat-label">Títulos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4K</span>
+          <span class="stat-label">Calidad</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="floating-card card-1"><img
+            src="https://images.ctfassets.net/4cd45et68cgf/Rx83JoRDMkYNlMC9MKzcB/2b14d5a59fc3937afd3f03191e19502d/Netflix-Symbol.png?w=700&h=456"
+            alt="Netflix" class="card-img" style="width: 200px; ;"> </div>
+        <div class="floating-card card-2"><img
+            src="https://cdn.pixabay.com/photo/2016/10/22/00/15/spotify-1759471_1280.jpg" alt="spotify" class="card-img"
+            style="width: 500px; ;" border-radius="500px"> </div>
+        <div class="floating-card card-3"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdpHnejgWkM2HZ8U545Zzc89doOzPs_j8tvQ&s" alt="HBO"
+            class="card-img" style="width: 500px; ;"> </div>
+        <div class="floating-card card-4"><img
+            src="https://i.pinimg.com/736x/1e/5b/dd/1e5bddb9ee827270a6360040c2ede70e.jpg" alt="crunchyroll"
+            class="card-img" style="width: 500px; ;"> </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOGO -->
+  <section class="section" id="catalogo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Catálogo</span>
+        <h2 class="section-title">Nuestros Servicios de Streaming</h2>
+        <p class="section-subtitle">Elige las plataformas que más te gusten y empieza a disfrutar hoy mismo</p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="todos" id="filter-todos">Todos</button>
+        <button class="filter-btn" data-filter="series" id="filter-series">Series & Películas</button>
+        <button class="filter-btn" data-filter="musica" id="filter-musica">Música</button>
+        <button class="filter-btn" data-filter="deportes" id="filter-deportes">Deportes</button>
+        <button class="filter-btn" data-filter="juegos" id="filter-juegos">Juegos</button>
+      </div>
+
+      <!-- Grid de servicios -->
+      <div class="services-grid" id="services-grid">
+
+        <!-- Tarjeta 1 -->
+        <article class="service-card" data-category="series" id="card-netflix">
+          <div class="card-ribbon popular">Popular</div>
+          <div class="card-image-area" style="background: linear-gradient(135deg, #1a0a0a 0%, #8b0000 100%);">
+            <span class="card-platform-icon"><img
+                src="data:image/png;base64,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"
+                alt="Netflix" class="card-img" style="width: 500px; ;"> </span>
+            <!-- Cambia por: <img src="tu-imagen.jpg" alt="Netflix" class="card-img" /> -->
+          </div>
+          <div class="card-body">
+            <div class="card-header-row">
+              <h3 class="card-name">Netflix</h3>
+              <span class="card-tag">Series & Películas</span>
+            </div>
+            <p class="card-desc">Las mejores series originales, películas y documentales en calidad 4K. Contenido para
+              toda la familia.</p>
+            <ul class="card-features">
+              <li>✔ Contenido 4K HDR</li>
+              <li>✔ Hasta 4 pantallas simultáneas</li>
+              <li>✔ Descargas offline</li>
+              <li>✔ Sin anuncios</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">Desde</span>
+                <span class="price-amount">$12.000</span>
+                <span class="price-period">/mes</span>
+              </div>
+              <button class="btn-card" id="btn-netflix">Ver Plan</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2 -->
+        <article class="service-card" data-category="series" id="card-disney">
+          <div class="card-image-area" style="background: linear-gradient(135deg, #000428 0%, #1a237e 100%);">
+            <span class="card-platform-icon"><img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1s7FtGMhgMcGB4CWWt5PFBo0w0grm3RKT1w&s"
+                alt="Disney" class="card-img" style="width: 500px; ;"></span>
+          </div>
+          <div class="card-body">
+            <div class="card-header-row">
+              <h3 class="card-name">Disney+</h3>
+              <span class="card-tag">Series & Películas</span>
+            </div>
+            <p class="card-desc">Disney, Marvel, Star Wars, Pixar y National Geographic. El entretenimiento familiar
+              definitivo.</p>
+            <ul class="card-features">
+              <li>✔ Contenido 4K Ultra HD</li>
+              <li>✔ Hasta 4 perfiles</li>
+              <li>✔ Nuevos estrenos</li>
+              <li>✔ Contenido exclusivo</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">Desde</span>
+                <span class="price-amount">$10.000 </span>
+                <span class="price-period">/mes</span>
+              </div>
+              <button class="btn-card" id="btn-disney">Ver Plan</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3 -->
+        <article class="service-card" data-category="series" id="card-hbo">
+          <div class="card-ribbon new">Nuevo</div>
+          <div class="card-image-area" style="background: linear-gradient(135deg, #1a0038 0%, #6a0dad 100%);">
+            <span class="card-platform-icon"><img
+                src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw0NDQ8NDQ0NDQ0NDw8NDQ0OFg8PEA0NFREWFhURFRUYHiggGBolGxUVIjEhJSkrLi4uGCszODMtNyouLysBCgoKDg0OFxAQGCsdIB0rLS0tLS0tLS0rLS0tLS4tKy0tLSstLSstLS0rLS0tKy0tKy0tLS0rLS4tLS0rLystK//AABEIAKgBLAMBEQACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAACAQMFBgcIAAT/xABKEAABAwICBwIICQkHBQAAAAABAAIDBBEFIQYHEjFBUWETcRQiMjVzgZGzFSNCUnJ0sbK0FjM0YoKEk6HRNlNVY3WSwUNEosPh/8QAGgEAAwADAQAAAAAAAAAAAAAAAAECBAUGA//EADwRAAIBAgIFCgQEBgIDAAAAAAABAgMRBAUSITFBcRMyNFFhgZGhsdFCweHwFCIzclJTc7LC8SM1FSVF/9oADAMBAAIRAxEAPwCwFd+bwBQACmIBQACmACgRTKYAKAAUCAUxBKBBKYBKCSECCUCIQI8kSeQI8glkpEslITJCRLEEEskJEsYSJEEiWIJEsQSJEEiWIIJGEhCCRJIQISQhJEkoAlIR5AiuVknWgKYFMpgAoEEpgUygQCmACgAFAgFMQSgQSmASgkJQIgoAhBJ5Ik8gTPJEkoEyUiWSkSxBBLJCRDGEhCCRLEEmSxBIkYSJYggkQSEIJEsQSESEEiCQiUASkIlAiqVknWgKYAKYAKYAKBAKAAUxAKAAUCAUxBKBBKYglAMJQSQUCIQIhIRKCWeQSSkSzyRLEEhMQQSyQkQxhIQgkSIJEsQSJYwkSIJEiCBCCRIgkIQSJJCBEhAiUgJQIqlZR1oCgAFMAFAimUwA5AAKYgFAAKYglAgFAglMAlAiCgkhAiECISEzyCSUiWeQIkJEsQQSeDhzCViWMJEMYSEIJECCTEMJEMQSExBIkQQSxhITEEiSUhCQIlIRKBEoEMrKOuAUwAUAApgAoEUymASgQCgAFMQCgQSgQSmBetB6aObFaOKZjZI3zAPjeA5rhsnIg71iY6coYecouzSPKq7Rdjff5HYR/htF/Cj/AKLkPx2J/mS8WYGnLrNAac08cOK1sULGxxxzOaxjAGtaLDIAbl1+AlKeHhKTu2jMpv8AImb6ptEMJMbCcNoiS1pJ7KPM27lyUsdibv8A5JeLMNzl1mMt0bw78pXU3gVN4P8ABAm7HYZ2fbeFBu3s2ttWyus54qt+B09N307XvusXpPQ27zKvyNwj/DaL+FH/AEWv/HYn+ZLxZ56cus9+RuEf4bRfwo/6I/HYn+ZLxYaT6zFNM9V1LNE+bDYxTVLAXCFpPZT2+TY+Q7kRlz5jYYPN6kJKNZ6UXv3r3LjUe81Xovo1VYpU+DQN2djOeV4IbTtva7uuRAbvJHQkb7FYqnh4acnwXX99Z6SaSubrwDVthVG0F8IrJhvlqQHi/wCrH5LfZfquYr5riKr1PRXUvfaeDm2ZC7A6Et2TRUhb83sorfYsPl6qd9N+LJMS0k1XUFS0uowKGfe3YuYHHk5nDvbb1rY4fN61N2qfnXn4+47mmsUw2einfTVMZjmjNnN3gg7nNPFp4FdJSqwqwU4O6Y2fMFZAwkSxBIljCRIgkIQSJYgkSIIEIJCEgRKQiUCJQIkrKOuAUwAUAApgByBAKYAKBAKAAUxBKBAKYBKBGQavfPND6cfdKwsx6LU4HjW5jOklxBrjm/WDRzOxeuc2GVzTO6xDXEHIcbLtcvqRWGpptbDNpyWgjoul/Ns+g37FxkuczCe0xFn9rHf6IPxYWw/+cv6n+J6fB3mRaR1L4aCsmjdsSRUtRLG7I7L2xOIOeWRCw8PBTrQi9jaXmTHW0aX0T1g41NiFLC+oNUyaaOJ8Jjizjc4BzrsaCLC5vuFs8l02LyzCxozko6Nle938z3nCNtRvlcmYx8GFYRBR9t2LA01M8lTM7i+V7rn1DcvWrWnV0dJ81JLght3LXpLpI+nmjoaKDwzEZ2mRkJOzHBCDYzTO4Nvw4r3w2FVSLq1JaMFv3t9SBI+F0Wk7B2vbYTO4ZmlDJo2nm1shO/qV66WAbtaa7bp+Qai66LaRMxGOQOifTVdM/squkk8uCThn8ppsbO42XhisK6DWvSjLWn1r72g0Y3rhwFtRQ+Gsb8fREEkb30znAPae4kO6WPNZmUYhwq8m9kvXd7CNKBdOIYSJEEiWMJEsQSJGEhMQSJEEiRBAhJCJCBEoESkBBWWdcApgEoABTAplAgFMAlAgFAAKYgFABKYglAjINXvnmh9OPulYWY9FqcDxrcxnSS4g1x5AHkAYYz+1jv8ARB+LC2T/AOuX9T/E9Pg7zMnAEWOYORB4ha08wMgjabtYxp5gAFNyb2sC26RzVzIWmgjikf2jBLtk7TIdobbo22s5wF8iR69y9sPGk5f8ra1auPaNW3l2XgIw3RTZONY4X/pDZKNgvvbTdhdmz0OZPqWxxd/wtC2y0vG+sp7EZktcSYXFYaVyCLc/CGuqrbjKKizC79bZt6lsnry9aW6erw1+Y9xe9NAPgnEdrd4DVe5dZY2C6TSt/EvUSObgu0ExBIkYSJYwkSxBIkYSJEEhCCRIggkQSAmyQibIETZAAKyzrglMAFAAKYAKBAKYAKBAKYAKBBKBAKYBKBGQ6vPPND6cfdKwsx6LU4HjW5jOklxBrjnrTzSDEIsVrY4q6rjjZM4NYyWRrWiwyAByXY4DDUZYem5QTdupGbTjFwTsdAUxvGwnMljbnmbLj5bWYTMRZ/ax3+iD8WFsX/1y/qf4l/B3mQ6Sse7D6xsQeZXUlQ2MMvtl5idshts73tayw8M0q0HLZdeoo7UaS0PwnSBuI0rhFiMTWzRmV84mZF2G0O0DtvIjZvkuoxlbBujNXi9Wq1r33bD3m42N/rkTGPmoq+Go7Tsntf2MslPKBmWTMNnNPI7varnTlC2krXV1wY7Fh0j0eqHVLMSwyZkFfGzsZGS3MFZBe/ZyWzBB3OH9LZeHxMFB0ayvB69W1PrXsCe5nyOxjSJ4MTMGp4Zd3hEtSx8DT87Zb45HReioYJfmdZtdSi7+w7IuWimjpoRNNPN4VX1jxJV1JGyHECzY2DgxoyA/+AeGKxXLaMYrRjHYvvexNlk1vY22mw40rXDt649mG8RA0gyOI5EWb+30WVlFB1K2m9kNffu9+4RpALqBMYSJYgpIYwgljCRLGEiRBIQgkIQSJEECJSESgCbJCKRWadgAoAJTEAoABTEAoABQIJTABQIBQIJTAJQIyDV555ofTj7pWFmPRanA8a3MZ0ltDmFxNma45p1ieeK/07vsC7bLujU+BnU+YjpGlcOzZmPIb9gXFSX5mYT2mIscPysdmPMg/FhbG3/rl/U/xL+DvMz2hzC1tjzILxzCLMDDtNdYFHh0T2QyR1NaQWxwxkPbG63lSkeSBvtvP8xscFltWvJOS0Y9fsXGDZqDRHTKqwyqfUAmdlQ4uq4nG3bOJJLweD7k59V0WLwNPEU1DY1sfV2cD0lFM3lo/pnhuItBgqWNkIzp5iI5mnlsnyu9tx1XLYjA16D/ADR1da1o8XFovzngC5IA5nILEsIxLSbWHh1A1zWStq6kXDYIHBwDv13jJg9p6LYYbLa1ZptaK638lvHY0jjmMVGIVL6qpdtSPsABk2OMeTG0cGi59t95XUUKEKMFCGxfdxM+ML0JYgkSMJEjCRIwkSxhIliCRIgECGEiRAJASAkImyCSbIA+crNOxCUCAUwAUAEpiAUAUygQSmB9mD4NVV8vY0kLpn73WsGsHznOOTR3rxr4inQjpVHYic4xV2zP8O1OzOANVXMjPFkDDJ/5uI+xaapn0U7U4X4u3lr9TFli1uR9VTqajI+KxB4d/mRNcD7HCy8459L4qfn9CVinvRhOlGgWI4a0yyMbPTjfPBdwYOb2kXb37uq2mFzKhiHop2fU/ke0K8ZathbtG9Fq7FHltJDtMabSTPOxFGeRdxO7IXOe5e2JxlLDq9R928c6kYbTYFDqXyvU4h43FsMeQP0nOz9gWnqZ9/BT8X9+pjvEvchVmpZtviMQcHfNljBB9bXC3sKUM/fx0/B/QSxD3o1/pPodiGFEGpiBicbNqIiXwk8r2BaejgL8FuMLjqOI5j19T2ntGpGWwx9ZZR6yBGRaM6E4jig26aENguR4TMTHFcGxANiXfsgrCxOPo4fVN6+pbTylUSM8otSwt8fiJv8ANhiAA/ac7P2Bameffw0/F/Q8nV7BVepdtviMRcDymiDgfW1wt7ClDPn8VPwZPKGEaTaD4jhgL6iESU4/7mC8kY+lkCzvIAz3raYbMKOI1Qdn1PU/r4lKSZedHNWFdX0zKl88VNFK0PhZIHyPfGdzy0EBoIzGe7ksbEZtSo1HBJya27iXI+TDdB3TYnU4Ua2GKemALCWPLagbIc7ZFxYgObl1PIr0qZgoUI19BtS7dgm95kLtT1UAbV9OTwBjkaCe+5t7Fh/+bp/wPxIMExbC56KofTVLNiWMi43tc07ntPFp5/YQQtrSqwqwU4O6ZLPmCsljCRDM5wLVpW1UDJ5JY6VsgDmRvDnyFh3FwFtm/K9+dlqq+a0qcnFLSt4DUGxY9q9fh9LJVTV0JbGPFYGPDpZD5LG57yfZv4IoZkq01CMHr7dgpQsr3LDWYTHFEZG1lPK4bHxLD45Dgy5yJFgXEc/F3LLhWlKVnBrt8fvvPNrtLcAvYgQCRIgEhCCQiQgQgECPWSEfKVnHZBKYAKBBKYAKBAKAAUCK2HUMlVPFTQi8s72xsBvYEneeQG89Apq1I04OctiFKSirs6N0bwKnw2mZTQNyGckhHjTSWze7r9gyXDYnEzxFRzn3diNTObm7s9jmkdDh4BrKmOEuzaw7T5HC9rhjQXEdbIoYWtXdqcb/AH1hGEpbEW3DtYGD1MgijrWte7JolbJCCeQc8AX6XWRUyzFU1pOGrss/Qp0ZpXsZM5oIIIBByIOYI5LAPIo0NHDTRthgijhiZfZjjAY1tzc2A6kqpzlOWlN3faNtvaWjHdMMMw93Z1VUxkv900PlkFxcXawHZ9dlkUMDXrq8I3XXsXmVGnKWxFPBdN8Kr5BFT1bDKfJikD4nOPJu2BtHoLqq+X4iitKcdXj6BKnKO1F8q6aOeN8MzGyRSNLHseAWuaeBCxYTlCSlF2aIObtP9GjhNe+BtzBIO2pnHM9kSRsk82kEeoHiu1wGL/E0VJ7VqfH6mbTnpIvOqzQpuJzOqappNFTuDdjd4RNa/Z/RAIJ7wOdsXNce8PFQhzn5Lr9iKs7akb8ijaxoYxoaxoDWtaAGtaBYAAbguTbbd2Ypj2L6dYRRPMc9bH2gJDo4g+ZzSODuzB2T32WXRy/E1VeMNXbq9SlFsOFae4PVvEcNbGJCQGsmEkBcTuAMgAcegTq5diaSvKGrs1+gOLRkb2BwLXAOa4EOacwQd4IWEnbWiSWtAAAAAAsAMgByQBz3pxVy0+kFXPC8xzQ1EUkbx8lwhj9o4EcQbLsMFCM8HCMldNP1ZW43XojpBFilHHUx2a/yJ4t/YzgDab3Zgg8QQuYxeGlh6rg+59a+/Mksms3RT4QpvCIG3rKUEsA3zQ73RdTxb1yy2isnLMZyFTQk/wAsvJ9fuJmjmrqSGZrq00X+EKnt5m3pKVwLgd00+RbF1AyJ9Q4rWZli+Rp6MedLyXX7BFXN4lcueho7WDpN8I1WxE69JTEthtulfudL/wADpnxK6jL8JyFO8udLb2dnv9DGnK7MXCzjzGEiRBIQgEEiASEIBIRNkCJsgD4is47IJTABQIBTAJQIBQACgRm2p6mbJi+04XMFNNK3o4lkd/ZIVqs6m44ay3tL1fyMbFO0DdtZUCGKSV3kxMfI7ua0k/YuUhFykorea9K7scv4piM1ZPJUzu25ZnF7jnYcmjkALADkF31KlGlBQgrJG2jFRVkfEV6DN66m8ZlqsPfDM4vdRyCJjjmewLQWNJ42O0O4BclnNCNOspR1aSv37zXYiKUtW8yTTLFnUGG1VWzy4o7Rki4Er3BjCRxG04LBwdBVq8Kb2N6+G1+R5wjpSSOY5ZHPc573Oe95LnvcS5z3E3LiTvJPFd0kkrLVY2NghxBBBIIzBGRB5piZ0nq5xiSvwqnnmO1MA6GVx3vcxxaHHqQAT1K4jMaEaOIlGOzau819SOjJoxDX3SNNLR1FvGjnkhv+q9m1/wCtbHIZvlJw61fw/wBl0XrZnuiWENw/D6akAAMUTe0PzpneNIf9xK1OKrOtWlPrerhu8jzk7u5guuPS+WmDcNpXmOSVnaVMrTZzYiSGxtI3F1iT0tzW1yfBRqXrTV0tnHrLpwvrZpgBdKewrJEs2/qc0ulkccLqpHSEMMlHI83cGt8qAk5mwzHIAjcAudzjBRiuXgrdfv7/AOzymt5tdaA8znTWL57r/Ss9zGuyy/otPh82VuKugGk7sKrA95JpZ9mOqYM7Nv4soHNtz3gnopx+EWIp2XOWz27/AFJOhI3hzQ5pDmuAc1wzDgcwQeIXHtNOzA1lpbq0lqK0z0L4Ioqh23OyTaHYyE+M9oA8YHfbLPoct5hM1jClo1U21s7SXG5sDA8KhoaaOlgFmRNtc73u3ue7qTcrUVq0q03OW1jSsYdrU0n8Hi+D4HWmqG3ncN8VOctnvdmO6/MLZZXhNOXKyWpbO1/QipKysakAXQGOMBIkYCQmMJEiASJEAgQgEhEgIETZK4FvK2B2YSgAFAglMAFABKBAKAM91KedJvqUnvoVp886PH9y9GYmL5i4m29I/wBArPqtR7py5zDfrQ4r1MGHORy+u9NuEoEbf1D/AJmu9JB91y5rPudT4MwcVtRk2tjzFWfu/wCJiWDlPS4d/wDazyoc9HOq7Q2BCRJv/Uz5lj9PP95chnPSnwRg1ueRrYiEkWFscLtfi1KwjmC14KMqbUqrW6D+Qqe8ztao8zmnWNOZcar3HhN2fqjY1g+6u2y6Ojhaa7PXWZUOajHgswbEEiWXzQmodDi1A9u/wuGP9mRwjd/J5WLjYqWHqJ/wt+Gv5ES2HTK4g8TnTWL57r/Ss9zGuxy/otPh82VuLAFmEM2/qc0ifLG/DZbuNOztaZ3KDaDXRn6Jc23Q24Lnc4wyi1Wj8Wp8evvBM2WtIMtukWKtoKOarc3a7Fl2t+c8kNY2/AFxGa9sPRdarGmt4m7I57rauWomknmdtyzOL3u5uPLkBkAOAC7CEIwiox2Ixm7lNqZLKgSJYwpJEEEjASEIBIkQCQibIETZAFsK2B2gSmACgQSgAFABKBAKYjPdSnnSb6lL76FabPOjx/cvRmLi+YuJtzST9ArPqtR7py5zDfrQ4r1MGHORy8u9NsQUAbf1D/ma70kH3XLms+51PgzBxW1GTa2fMVZ+7/iYlg5T0uHf/azyo89HOpXaGeQkI3/qZ8yx+nn+8uQznpT4Iwa3PKOuOpEFNh8x3Q4nTynuYyR3/CrJ4ac6keuDXoKmrtmfg3zGYWoPM501p0DqfGqq4s2csqIz85r2i5/3h49S7LK6inhYdmr77jJpv8pigWwKYgkSzJdXdAanGKJgBIjlFS8/NbF44J/aDR61hZjUVPDTfWreOr0Ik9R0guLPE511ieeq/wBKz3Ma7HL+i0+HzZT2GPrMIN56r9FTQUxqZ22q6poLmnfDDvbH0J3nrYcFyuZ4zlp6EX+WPm+v2+oIzdawZ82JUMVVBJTzN2opmFjxuNjxB4EbweiunUlTkpx2oTVzn3H8Glw+qkpZcyw3Y/cJYj5Lx3/yII4LrsPXjWpqcd/kzGkrOx8TV6kMYSJYwEiWMBIkYCQhAJEiAQIkBIRNkAWkrYnahKACUwAUCCUAEoEApgZ7qU86TfUpffQrTZ50eP7l6MxMXzFxNuaSfoFZ9VqPdOXOYb9aHFepgw5yOXl3ptiCgDb+of8AM13pIPuuXNZ9zqfBmDitqMm1s+Yqz93/ABMSwcp6XDv/ALWeVHno51XZmeQgRv8A1M+ZY/Tz/eXIZz0p8EYNbnFv17+bab6633Mq9si/Xl+35oKPOMg1aY83EMLhcXXnp2imqBx22AAOP0m7J7yeSw8yw/IYiS3PWu/2ZNSNpFHWNoY3F4GuiLWVlPtdi92TZGnfE/plkeB7yqy7HPCzaeuL2+4Qnomh8UwasonmOqppoHDLx2nZPVrx4rh1BXV0q9Oqrwkme909h7DMJqqt4jpaaadx/u2kgdS7c0dSU6tanSV5ySJbSN6at9CvgmJ0s5a+tnAa8tzbDFv7Jp455k8SByXKZjj/AMTJRjqivPt9jxlK5mi1pJzrrE89V/pWe5jXY5f0Wnw+bG9hfNVWivhtR4bO29LSuGwCMp6gZgdWtyJ62HNYua4zkocnHnS8l9RG7XODQSSAACSTkABxK5gDSOlenlXUVhfRVEkFNA7ZgDDYS2Ocjx8oHgDla2V7rp8Ll1OFK1SKbe3s7PveebkbT0P0hZidI2cWbK34uojHyJQM7fqneOh6FaLF4Z4eo47t3AtO6Ph1gaMjEaXajaPC6cF8J4yN+VEe+2XUDqvTAYrkKlnzXt9yZxujSQFsiCCMiDkQeS6gxWMJEDCQmMKSRgJEiAQIQCRIgEATZIRZytkduApiCUAEoEAoAJTEEoAzvUs9oxWQEgF9HK1oPyndrEbD1An1LT54m8Mv3L0Zi4vmd5t7ST9ArPqtR7py5rDfrQ4r1MCHORy8u+NuFAjbuoeZuxXx3G3tQP2eJbZ4v7VzefRd6b4/IwcUtaMp1s+Yqz93/ExLAynpcO/+1nlR56OdV2ZnkIEb81LStdg4aHAujqJmvHFpJDhf1ELkc6TWJu96Rg1ucfHr2820311vuZV65F+vL9vzQUecau0L0omwiq7eMbcTwGVEF7CWO/Dk4Z2P9St7jcJHE09F6mtj6j2nHSR0Jo7pFR4nEJqSZr/nxnKSI8nt3j7DwXH4jDVcPLRqK3ozFcWtpdS0HIi/escR4NAyAA7kbQPhxXGaSiDHVU8cPaPbHGHHN73GwAG879/BetKhUqtqEb21jsfevIRofSLBpsR0lqqSHJ0kzC95zEUQhj2pD0A9pIHFdXh68aGBhUluXi7vUPcbswnDYaOnipYG7MULQxo4nm4niSbknmVzFWrKrNzltYjAdbWlPZs+DKd3xkrQatw+RCd0Xe7ef1fpLbZThNJ8tNals49fd68CZM1QF0B5MyHQvSF2GVbZczBJaOpYM9qO/lAfObvHrHFYWNwyxFNx3rZ99oKVmb9gmZIxsjHB7HtD2ObmHNIuCDysuTaabT3Huaq1n6M9hL8IQN+KmdaoaP8Apznc/udx69632WYrTjyUtq2cPp6cDHqwtrRggW1MdjCRLKgCRLGEiRBIQgECEAkImyBFkK2R3ASmIJQACgQSgAFMQSgB01TJDI2WF7o5YztMkYS1zTzBUzhGcXGSumS0mrMvtTp7jMsb4pK1zo5GOjeNiAbTHCxFw2+4rEjluFjJSUNa7X7nlyFNa0jGFnHqQgR9OGYnUUconpZnwytBAeziDvBByI6FedWlCrHRmroiUVJWZc8W01xWsgfTVNWZYZNnbZsQt2tlwcM2tB3gH1LHpYDD0pqcIWa7X7kKlBO6RjyzCiECLlgmPVuHvc+jqHwOeLP2dlzXgbrtcCDbPO3FeFfD0q6tUjex5yintPoxvSvEcQjbFWVJmjY/tGtLYmWfYi/itHAn2qKGDoUHpU42b4/MlQitiLMFkjK1LUSQvEkMj4pG+S+NzmOHcRmpnGMlaSuiWZRR6x8biGyK0yDh2zIpD7bXPrWvnleFl8FuDZ5uERVWsbG5Rsms7Mf5TImH22uPUiGV4WLvoX4tk6KRjdTUSTvMk0j5pHeU+VznuI5XPBZsYxgrRVl2CZkNFp1jEEbYo66TYYA1oe2KQho3Dac0k+srDnl+Gm9JwXmvQl2KNHpXiMNRPVR1GzUVWz28uxES/ZFhvbYeq27oqng6M4RhKOqOxXZLLg7T/GnAjw5wvxDIAfbsrxWW4VfB5v3JbMfklfI9z5HOe95LnvcS5znHeSTvKzElFWWpIhnmpEMqNSJZe8K0oxGjjEVPVPZEN0ZDHtb3bQNvUsWrhKNV6U43YlNrYfVV6YYnPE+Gap245Glj2lkObT+zkohgqEJKUY2a7X7kupJ6rllCyTyYwkSyoEiWMJCEAkSMBIQgEhE2QIsRWzO4CUwAUAEoEAoAJTEEoEApgEoEEoEQgAlBJCBEIEQgTPJEnkCPBIliCCSQkSxhIhiCRLGEiWNqRAwpJY2pEMqNSJZUakQxtUksqNSIZUakSyo1IljCkljCRLGAkSIIEIJCJQIsBWzO5CUwCUAAoEEoAJTEEoABTEEoEEoEFAEFBJCBMhAiECPJEnkEslIlkhAhBIhiCRLEEiWMJEMYUklQJEMbUiWVGpEMbVJLKjUiGVGpMllRqRDKjVImMJEMYSJGEhMQSEIIJJsgDHytmd0EpiCUAAoEEoAJTEEoEAoAJTEEoEQgQSgRCBEIEeSJIQJkoJZ5IliQSyQkSxBIljCRLEEiGVApJY2pEMbUiWVGpMgqBSQyo1IllRqRDG1SSyoEiWMJEsqBIkYSJYgkISBEpCMeK2h3YSmIJQACgQSmASgQSgQCgAlMQSgRBQIKBEIEQgR5IkhBJKBMlIklIlkhBLEEiWMJEsQUkMqNSJYwghjCkllQJMgqBSQyo1IllRqRDKjVJLGEiWVAkSxhIkYSJEEhCCQiUCP/2Q=="
+                alt="HBO Max " class="card-img" style="width: 500px; ;"> </span>
+          </div>
+          <div class="card-body">
+            <div class="card-header-row">
+              <h3 class="card-name">HBO Max</h3>
+              <span class="card-tag">Series & Películas</span>
+            </div>
+            <p class="card-desc">Series de culto, películas de Warner Bros y contenido HBO original de máxima calidad.
+            </p>
+            <ul class="card-features">
+              <li>✔ Estrenos simultáneos</li>
+              <li>✔ Contenido adulto y familiar</li>
+              <li>✔ 3 pantallas simultáneas</li>
+              <li>✔ Calidad hasta 4K</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">Desde</span>
+                <span class="price-amount">$8.000 </span>
+                <span class="price-period">/mes</span>
+              </div>
+              <button class="btn-card" id="btn-hbo">Ver Plan</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 4 -->
+        <article class="service-card" data-category="musica" id="card-spotify">
+          <div class="card-image-area" style="background: linear-gradient(135deg, #003d1a 0%, #1db954 100%);">
+            <span class="card-platform-icon"><img src="https://www.santandersmusic.com/media/magazine/spotify-2-1.jpg"
+                alt="spotify" class="card-img" style="width: 500px; ;"> </span>
+          </div>
+          <div class="card-body">
+            <div class="card-header-row">
+              <h3 class="card-name">Spotify</h3>
+              <span class="card-tag">Música</span>
+            </div>
+            <p class="card-desc">Más de 100 millones de canciones, podcasts y audiolibros. La música que amas siempre
+              disponible.</p>
+            <ul class="card-features">
+              <li>✔ Sin anuncios</li>
+              <li>✔ Escucha offline</li>
+              <li>✔ Audio de alta calidad</li>
+              <li>✔ Playlists ilimitadas</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">Desde</span>
+                <span class="price-amount">$11.000 </span>
+                <span class="price-period">/mes</span>
+              </div>
+              <button class="btn-card" id="btn-spotify">Ver Plan</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 5 -->
+        <article class="service-card" data-category="deportes" id="card-espn">
+          <div class="card-ribbon oferta">Oferta</div>
+          <div class="card-image-area" style="background: linear-gradient(135deg, #001f3f 0%, #e63946 100%);">
+            <span class="card-platform-icon"><img
+                src="https://diem369.com/cdn/shop/files/win-sports-1698354.png?v=1769641693" alt="WIN Sports +"
+                class="card-img" style="width: 500px; ;"> </span>
+          </div>
+          <div class="card-body">
+            <div class="card-header-row">
+              <h3 class="card-name">WIN Sports + </h3>
+              <span class="card-tag">Deportes</span>
+            </div>
+            <p class="card-desc">Fútbol, NBA, NFL, MLB, MMA y más deportes en vivo. Cobertura completa 24/7.</p>
+            <ul class="card-features">
+              <li>✔ Deportes en vivo</li>
+              <li>✔ Análisis y estadísticas</li>
+              <li>✔ Multideporte</li>
+              <li>✔ Repeticiones HD</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">Desde</span>
+                <span class="price-amount">$25.000 </span>
+                <span class="price-period">/mes</span>
+              </div>
+              <button class="btn-card" id="btn-espn">Ver Plan</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 6 -->
+        <article class="service-card" data-category="juegos" id="card-gamepass">
+          <div class="card-image-area" style="background: linear-gradient(135deg, #001a00 0%, #107c10 100%);">
+            <span class="card-platform-icon"><img
+                src="https://www.hd-tecnologia.com/imagenes/articulos/2026/04/Xbox-Game-Pass-podria-volverse-mas-flexible-con-planes-personalizables.jpg"
+                alt="Xbox Game Pass" class="card-img" style="width: 500px; ;"> </span>
+          </div>
+          <div class="card-body">
+            <div class="card-header-row">
+              <h3 class="card-name">Xbox Game Pass</h3>
+              <span class="card-tag">Juegos</span>
+            </div>
+            <p class="card-desc">Más de 100 juegos de alta calidad disponibles para PC y consola. Juega cuando quieras.
+            </p>
+            <ul class="card-features">
+              <li>✔ +100 juegos incluidos</li>
+              <li>✔ Estrenos día uno</li>
+              <li>✔ PC y consola</li>
+              <li>✔ Descuentos exclusivos</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">Desde</span>
+                <span class="price-amount">$35.000 </span>
+                <span class="price-period">/mes</span>
+              </div>
+              <button class="btn-card" id="btn-gamepass">Ver Plan</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 7 -->
+        <article class="service-card" data-category="series" id="card-amazon">
+          <div class="card-image-area" style="background: linear-gradient(135deg, #1a1400 0%, #ff9900 100%);">
+            <span class="card-platform-icon"><img
+                src="https://cdn.colombia.com/sdi/2020/03/20/amazon-prime-reduce-calidad-por-demanda-ante-el-covid-19-820155.jpg"
+                alt="Amazon Prime Video" class="card-img" style="width: 500px; ;"> </span>
+          </div>
+          <div class="card-body">
+            <div class="card-header-row">
+              <h3 class="card-name">Amazon Prime Video</h3>
+              <span class="card-tag">Series & Películas</span>
+            </div>
+            <p class="card-desc">Series originales, películas y deportes en vivo. Incluye beneficios adicionales de
+              Amazon.</p>
+            <ul class="card-features">
+              <li>✔ Series y películas originales</li>
+              <li>✔ Canales adicionales</li>
+              <li>✔ 4K y HDR</li>
+              <li>✔ Multipantalla</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">Desde</span>
+                <span class="price-amount">$9.000</span>
+                <span class="price-period">/mes</span>
+              </div>
+              <button class="btn-card" id="btn-amazon">Ver Plan</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 8 -->
+        <article class="service-card" data-category="musica" id="card-apple-music">
+          <div class="card-image-area" style="background: linear-gradient(135deg, #1a0a1a 0%, #fc3c44 100%);">
+            <span class="card-platform-icon"><img src="https://www.trecebits.com/wp-content/uploads/2023/05/Deezer.webp"
+                alt="Deezer" class="card-img" style="width: 500px; ;"> </span>
+          </div>
+          <div class="card-body">
+            <div class="card-header-row">
+              <h3 class="card-name">Deezer</h3>
+              <span class="card-tag">Música</span>
+            </div>
+            <p class="card-desc">100 millones de canciones en audio espacial Dolby Atmos. La experiencia musical más
+              inmersiva.</p>
+            <ul class="card-features">
+              <li>✔ Audio espacial Dolby</li>
+              <li>✔ Letras sincronizadas</li>
+              <li>✔ Radio en vivo</li>
+              <li>✔ Sin anuncios</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">Desde</span>
+                <span class="price-amount">$7.000 </span>
+                <span class="price-period">/mes</span>
+              </div>
+              <button class="btn-card" id="btn-apple-music">Ver Plan</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 9 -->
+        <article class="service-card" data-category="deportes" id="card-dazn">
+          <div class="card-image-area" style="background: linear-gradient(135deg, #000814 0%, #0077b6 100%);">
+            <span class="card-platform-icon"><img
+                src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/2cb6cb166812723.641e66c6f30f9.png"
+                alt="Directv Go" class="card-img" style="width: 500px; ;"> </span>
+          </div>
+          <div class="card-body">
+            <div class="card-header-row">
+              <h3 class="card-name">Directv Go </h3>
+              <span class="card-tag">Deportes</span>
+            </div>
+            <p class="card-desc">La plataforma líder de deportes en vivo. Boxeo, fútbol, MMA y los mejores eventos
+              mundiales.</p>
+            <ul class="card-features">
+              <li>✔ Eventos exclusivos</li>
+              <li>✔ Sin contrato fijo</li>
+              <li>✔ Múltiples dispositivos</li>
+              <li>✔ Repeticiones ilimitadas</li>
+            </ul>
+            <div class="card-footer">
+              <div class="card-price">
+                <span class="price-from">Desde</span>
+                <span class="price-amount">$X.XX</span>
+                <span class="price-period">/mes</span>
+              </div>
+              <button class="btn-card" id="btn-dazn">Ver Plan</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- CONTACTO / CTA -->
+  <section class="section section-cta" id="contacto">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-glow"></div>
+        <span class="section-badge">¿Preguntas?</span>
+        <h2 class="cta-title">¿Listo para empezar?</h2>
+        <p class="cta-desc">Contáctanos y encuentra el plan perfecto para ti. Respuesta en menos de 1 hora.</p>
+        <div class="cta-actions">
+          <a href="https://w.app/stream_plus" class="btn-primary" id="btn-whatsapp">💬 WhatsApp</a>
+          <a href="https://w.app/stream_plus" class="btn-ghost" id="btn-email">✉ Email</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <span class="logo-icon">▶</span>
+        <span class="logo-text">Stream<span class="logo-accent">Plus</span></span>
+      </div>
+      <p class="footer-copy">© 2025 StreamPlus. Todos los derechos reservados.</p>
+      <div class="footer-links">
+        <a href="#" class="footer-link">Términos</a>
+        <a href="#" class="footer-link">Privacidad</a>
+        <a href="#contacto" class="footer-link">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
